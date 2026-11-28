@@ -41,8 +41,8 @@ function NavLink({ item, path, onNavigate }: { item: Item; path: string; onNavig
       onClick={onNavigate}
       aria-current={active ? "page" : undefined}
       className={cn(
-        "flex h-9 items-center gap-3 rounded-full px-3 text-[14.5px] transition-colors",
-        active ? "bg-surface font-semibold text-ink shadow-[0_0_0_1px_var(--line),0_1px_2px_rgba(26,24,20,0.06)]" : "font-medium text-ink-2 hover:bg-surface-2 hover:text-ink",
+        "flex h-10 items-center gap-3 rounded-[12px] px-3 text-[14.5px] transition-colors",
+        active ? "bg-white/[0.09] font-semibold text-white" : "font-medium text-on-plane-2 hover:bg-white/[0.05] hover:text-white",
       )}
     >
       <Icon size={17} strokeWidth={active ? 2.1 : 1.8} />
@@ -68,13 +68,13 @@ function NavList({ path, onNavigate }: { path: string; onNavigate?: () => void }
 function Profile({ path, onNavigate }: { path: string; onNavigate?: () => void }) {
   const active = isActive(path, "/settings");
   return (
-    <Link href="/settings" onClick={onNavigate} className={cn("flex shrink-0 items-center gap-3 rounded-[14px] px-2 py-2 transition-colors", active ? "bg-surface shadow-[0_0_0_1px_var(--line),0_1px_2px_rgba(26,24,20,0.06)]" : "hover:bg-surface-2")}>
-      <span className="flex h-8 w-8 items-center justify-center rounded-full bg-ink text-[13px] font-semibold text-bg">A</span>
+    <Link href="/settings" onClick={onNavigate} className={cn("flex shrink-0 items-center gap-3 rounded-[14px] px-2 py-2 transition-colors", active ? "bg-white/[0.09]" : "hover:bg-white/[0.05]")}>
+      <span className="font-display flex h-8 w-8 items-center justify-center rounded-full bg-signal text-[14px] font-bold text-signal-ink">A</span>
       <span className="min-w-0 flex-1">
-        <span className="block text-[14px] font-medium text-ink">Ashwath</span>
-        <span className="block text-[12px] text-ink-3">Settings</span>
+        <span className="block text-[14px] font-medium text-white">Ashwath</span>
+        <span className="block text-[12px] text-on-plane-2">Settings</span>
       </span>
-      <Settings size={16} className="text-ink-3" />
+      <Settings size={16} className="text-on-plane-2" />
     </Link>
   );
 }
@@ -98,8 +98,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </a>
 
       {/* Desktop sidebar */}
-      <aside className="fixed inset-y-0 left-0 z-30 hidden w-[244px] flex-col bg-bg px-3 pb-3 pt-4 lg:flex">
-        <Logo />
+      <aside className="fixed inset-y-0 left-0 z-30 hidden w-[248px] flex-col bg-plane px-3 pb-3 pt-5 lg:flex">
+        <Logo light />
         <div className="scrollbar-thin mt-6 min-h-0 flex-1 overflow-y-auto">
           <NavList path={path} />
         </div>
@@ -107,7 +107,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </aside>
 
       {/* Mobile top bar */}
-      <header className="sticky top-0 z-30 flex h-14 items-center justify-between bg-bg/90 px-3 backdrop-blur lg:hidden">
+      <header className="sticky top-0 z-30 flex h-14 items-center justify-between border-b border-line bg-bg/95 px-3 backdrop-blur lg:hidden">
         <Logo />
         <button type="button" onClick={() => setOpen(true)} className="flex h-10 w-10 items-center justify-center rounded-[10px] text-ink-2 hover:bg-surface-2" aria-label="Open menu">
           <Menu size={20} />
@@ -117,10 +117,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       {open ? (
         <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true" aria-label="Menu">
           <button type="button" className="animate-fade-in absolute inset-0 bg-black/30" aria-label="Close menu" onClick={() => setOpen(false)} />
-          <div className="animate-fade-up absolute inset-y-0 right-0 flex w-[min(320px,86vw)] flex-col bg-bg px-3 pb-3 pt-3 shadow-[var(--shadow-pop)]">
+          <div className="animate-fade-up absolute inset-y-0 right-0 flex w-[min(320px,86vw)] flex-col bg-plane px-3 pb-3 pt-3 shadow-[var(--shadow-pop)]">
             <div className="flex items-center justify-between">
-              <Logo />
-              <button type="button" onClick={() => setOpen(false)} className="flex h-10 w-10 items-center justify-center rounded-[10px] text-ink-2 hover:bg-surface-2" aria-label="Close menu">
+              <Logo light />
+              <button type="button" onClick={() => setOpen(false)} className="flex h-10 w-10 items-center justify-center rounded-[10px] text-on-plane-2 hover:bg-white/[0.06] hover:text-white" aria-label="Close menu">
                 <X size={20} />
               </button>
             </div>
@@ -132,7 +132,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       ) : null}
 
-      <main id="main" className="pb-24 lg:pb-12 lg:pl-[244px]">
+      <main id="main" className="pb-24 transition-[padding] duration-200 lg:pb-12 lg:pl-[248px] lg:pr-[var(--dock-w,0px)]">
         {children}
       </main>
 

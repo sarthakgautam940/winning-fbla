@@ -27,7 +27,7 @@ export function UnitView({ unitId }: { unitId: string }) {
         </Link>
       </nav>
       <p className="mt-4 text-[13.5px] font-medium text-ink-3">Unit {u.n}</p>
-      <h1 className="mt-1 text-[32px] font-semibold leading-tight tracking-[-0.025em] text-ink">{u.title}</h1>
+      <h1 className="font-display mt-1 text-[32px] font-semibold leading-tight tracking-[-0.025em] text-ink">{u.title}</h1>
       <p className="mt-2 max-w-2xl text-[16px] leading-relaxed text-ink-2">{u.summary}</p>
 
       {area ? (

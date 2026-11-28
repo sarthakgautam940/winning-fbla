@@ -6,7 +6,7 @@ import { ArrowRight, ClipboardCheck } from "lucide-react";
 import { catalog } from "@/lib/catalog";
 import { projectedScore, readinessBand } from "@/lib/analytics";
 import { useProgress, useReady } from "@/lib/progress/store";
-import { Card, EmptyState, LinkButton, PageHeader, SectionTitle } from "@/components/ui/primitives";
+import { Card, EmptyState, LinkButton, PageHeader, RisingLine, SectionTitle } from "@/components/ui/primitives";
 
 export function TestsView() {
   const p = useProgress();
@@ -21,25 +21,28 @@ export function TestsView() {
       <PageHeader title="Practice tests" description="Five full tests in the real format: 100 questions in 50 minutes, the eight areas in their official proportions, mixed in order. Every question is new and appears nowhere else in the app." />
 
       {ready ? (
-        <Card className="mb-10 px-7 py-7 text-center">
-          <p className="text-[13.5px] font-semibold text-ink-3">Projected score</p>
-          {projection.ready ? (
-            <>
-              <p className="tnum mt-2 text-[52px] font-bold leading-none tracking-[-0.035em] text-ink">
-                {projection.low}–{projection.high}
-                <span className="ml-2 text-[18px] font-semibold tracking-normal text-ink-3">of 100</span>
-              </p>
-              <p className="mx-auto mt-3 max-w-lg text-[14.5px] leading-relaxed text-ink-2">
-                <span className="font-semibold text-ink">{readinessBand(projection.score).label}.</span> {readinessBand(projection.score).note}
-              </p>
-            </>
-          ) : (
-            <>
-              <p className="mt-2 text-[34px] font-bold leading-none tracking-[-0.03em] text-ink-2">Not enough answers yet</p>
-              <p className="tnum mx-auto mt-3 max-w-md text-[14.5px] leading-relaxed text-ink-2">Answer {projection.needed} more questions anywhere in the app, and your projected score range appears here.</p>
-            </>
-          )}
-        </Card>
+        <section className="relative mb-12 overflow-hidden rounded-[var(--radius-xl)] bg-plane px-7 py-9 sm:px-10">
+          <RisingLine className="-right-8 -top-10 h-[280px] w-[280px]" />
+          <div className="relative">
+            <p className="text-[14px] font-medium text-on-plane-2">Projected score</p>
+            {projection.ready ? (
+              <>
+                <p className="font-display tnum mt-3 text-[64px] font-bold leading-none tracking-[-0.045em] text-white">
+                  {projection.low}–{projection.high}
+                  <span className="ml-3 text-[18px] font-semibold tracking-normal text-on-plane-2">of 100</span>
+                </p>
+                <p className="mt-4 max-w-lg text-[15px] leading-relaxed text-on-plane-2">
+                  <span className="font-semibold text-white">{readinessBand(projection.score).label}.</span> {readinessBand(projection.score).note}
+                </p>
+              </>
+            ) : (
+              <>
+                <p className="font-display mt-3 text-[38px] font-bold leading-[1.05] tracking-[-0.035em] text-white">Not enough answers yet</p>
+                <p className="tnum mt-3 max-w-md text-[15px] leading-relaxed text-on-plane-2">Answer {projection.needed} more questions anywhere in the app, and your projected score range appears here.</p>
+              </>
+            )}
+          </div>
+        </section>
       ) : null}
 
       {catalog.practiceTests.length ? (

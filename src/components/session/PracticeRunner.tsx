@@ -41,7 +41,7 @@ export function PracticeRunner({ ids, title, mode = "bank", onExit }: { ids: str
   const current = list[index];
 
   return (
-    <div className="fixed inset-0 z-40 flex flex-col bg-bg">
+    <div className="fixed inset-y-0 left-0 right-0 z-40 flex flex-col bg-bg transition-[right] duration-200 lg:right-[var(--dock-w,0px)]">
       <div className="flex h-14 shrink-0 items-center justify-between gap-3 border-b border-line bg-surface px-4 sm:px-6">
         <div className="min-w-0">
           <p className="truncate text-[14px] font-semibold text-ink">{title}</p>
@@ -60,7 +60,7 @@ export function PracticeRunner({ ids, title, mode = "bank", onExit }: { ids: str
           ) : done ? (
             <div className="animate-fade-up rounded-[var(--radius-lg)] border border-line bg-surface px-6 py-10 text-center">
               <p className="text-[13.5px] text-ink-3">Session complete</p>
-              <p className="tnum mt-2 text-[44px] font-semibold leading-none text-ink">
+              <p className="font-display tnum mt-2 text-[44px] font-semibold leading-none text-ink">
                 {correct}
                 <span className="text-[22px] font-medium text-ink-3"> / {Object.keys(answered).length}</span>
               </p>
