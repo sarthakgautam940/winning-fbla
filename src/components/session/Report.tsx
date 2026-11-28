@@ -98,12 +98,12 @@ export function Report({ sessionId }: { sessionId: string }) {
         <span className="mx-2 text-line-strong">/</span>
         {new Date(session.finishedAt).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}
       </p>
-      <h1 className="mt-1.5 text-[28px] font-semibold tracking-[-0.02em] text-ink">{session.title}</h1>
+      <h1 className="font-display mt-1.5 text-[28px] font-semibold tracking-[-0.02em] text-ink">{session.title}</h1>
 
       <div className="mt-7 grid gap-3 sm:grid-cols-[1.2fr_1fr_1fr]">
         <Card className="px-5 py-5">
           <p className="text-[13px] text-ink-3">Score</p>
-          <p className="mt-1 text-[52px] font-semibold leading-none tracking-[-0.03em] text-ink">
+          <p className="font-display mt-1 text-[52px] font-semibold leading-none tracking-[-0.03em] text-ink">
             {session.correct}
             <span className="text-[24px] font-medium text-ink-3"> / {session.total}</span>
           </p>
@@ -111,7 +111,7 @@ export function Report({ sessionId }: { sessionId: string }) {
         </Card>
         <Card className="px-5 py-5">
           <p className="text-[13px] text-ink-3">Time used</p>
-          <p className="tnum mt-1 text-[28px] font-semibold text-ink">{minutes(session.ms)}</p>
+          <p className="font-display tnum mt-1 text-[28px] font-semibold text-ink">{minutes(session.ms)}</p>
           <p className="tnum mt-1 text-[13.5px] text-ink-2">
             {session.limitMs ? `of ${minutes(session.limitMs)}. ` : ""}
             {avgSec.toFixed(0)} s per question{session.kind === "test" || session.kind === "unit" ? " (target 30)" : ""}
@@ -127,7 +127,7 @@ export function Report({ sessionId }: { sessionId: string }) {
           ) : (
             <>
               <p className="text-[13px] text-ink-3">Mastery target</p>
-              <p className="mt-1 text-[28px] font-semibold text-ink">80%</p>
+              <p className="font-display mt-1 text-[28px] font-semibold text-ink">80%</p>
               <p className="mt-1 text-[13.5px] text-ink-2">{pct >= 0.8 ? "Met. Move on, and revisit the misses below." : "Not yet. Reread the sections behind your misses, then retry them."}</p>
             </>
           )}

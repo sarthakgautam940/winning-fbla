@@ -1,0 +1,26 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0711sf133_a1q.js"
+3:"/_next/static/chunks/0772lk3kaprz-.js"
+4:I[83693,["$2","$3"],"GlyphSprite"]
+5:I[24424,["$2","$3"],"JumpDialog"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:"/_next/static/chunks/2n5qeheznvl4u.js"
+9:I[22016,["$2","$3","$8"],""]
+d:I[97367,["$2","$3"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2","$3"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2","$3"],"$13"]
+16:I[68027,["$2","$3"],"default",1]
+:HL["/_next/static/chunks/0fjfv-6ha14xz.css","style"]
+b:X
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"style":{"maxWidth":560,"margin":"18vh auto","padding":"0 20px"},"children":[["$","h1",null,{"className":"title","children":"Page not found"}],["$","p",null,{"className":"subtitle","children":"That page isn't part of the bank."}],["$","$L9",null,{"className":"btn","href":"/","style":{"marginTop":24},"children":"Today"}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/2n5qeheznvl4u.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0fjfv-6ha14xz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0711sf133_a1q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0772lk3kaprz-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"hpvSLW_variable","children":["$","body",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"style":{"maxWidth":560,"margin":"18vh auto","padding":"0 20px"},"children":[["$","h1",null,{"className":"title","children":"Page not found"}],["$","p",null,{"className":"subtitle","children":"That page isn't part of the bank."}],["$","$L9",null,{"className":"btn","href":"/","style":{"marginTop":24},"children":"Today"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0fjfv-6ha14xz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"59Vf4s7Onqri33tp1rJol"}
+b:C
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]
+17:I[27201,["$2","$3"],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"SAT Bank"}],["$","meta","1",{"name":"description","content":"Every hard SAT question type, mastered five times over."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/icon.svg?icon.2z4rfk1co32dv.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","4",{}]]

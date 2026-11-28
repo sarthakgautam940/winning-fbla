@@ -8,7 +8,7 @@ import { dueCardCount, mistakes, skillStats, streak } from "@/lib/analytics";
 import { buildPlan, daysBetween, parseDate } from "@/lib/planner";
 import { dayKey, useProgress, useReady } from "@/lib/progress/store";
 import { useNow } from "@/lib/use-now";
-import { Card, cn, LinkButton, ProgressBar, SectionTitle } from "@/components/ui/primitives";
+import { Card, cn, LinkButton, ProgressBar, RisingLine, SectionTitle } from "@/components/ui/primitives";
 import { Roadmap } from "@/components/progress/Roadmap";
 import { SkillGrid, SkillLegend } from "@/components/progress/SkillGrid";
 
@@ -62,46 +62,49 @@ export function HomeView() {
   return (
     <div className="animate-fade-up mx-auto max-w-6xl px-5 pb-16 pt-8 sm:px-8 lg:pt-12">
       <header>
-        <h1 className="text-[32px] font-bold leading-[1.1] tracking-[-0.03em] text-ink sm:text-[36px]">
+        <h1 className="font-display text-[36px] font-bold leading-[1.02] text-ink sm:text-[48px]">
           {greeting(today.getHours())}, Ashwath.
         </h1>
-        <p className="mt-2.5 text-[15.5px] text-ink-2">{status}</p>
+        <p className="mt-3 text-[16px] text-ink-2">{status}</p>
       </header>
 
       <div className="mt-9 grid gap-x-8 gap-y-10 lg:grid-cols-[minmax(0,1fr)_340px]">
         <div className="flex min-w-0 flex-col gap-10">
-          {/* Continue */}
-          <Card className="px-7 py-7">
-            {next ? (
-              <>
-                <h2 className="text-[26px] font-bold leading-tight tracking-[-0.025em] text-ink">{next.title}</h2>
-                <p className="mt-2 max-w-xl text-[15px] leading-relaxed text-ink-2">{next.summary}</p>
-                <div className="mt-6 flex flex-wrap items-center gap-4">
-                  <LinkButton href={`/learn/${next.unit}/${next.id}`} variant="primary" size="lg">
-                    {p.lessons[next.id]?.seen?.length ? "Continue lesson" : "Start lesson"}
-                    <ArrowRight size={17} />
-                  </LinkButton>
-                  <span className="tnum text-[14px] text-ink-3">
-                    Unit {catalog.units.find((u) => u.id === next.unit)?.n}, lesson {next.n}, {next.minutes} minutes
+          {/* Continue: the page's one loud moment, on the ink plane */}
+          <section className="relative overflow-hidden rounded-[var(--radius-xl)] bg-plane px-7 py-8 sm:px-10 sm:py-10">
+            <RisingLine className="-right-10 -top-6 h-[300px] w-[300px] sm:-right-4" />
+            <div className="relative">
+              {next ? (
+                <>
+                  <h2 className="font-display max-w-[18ch] text-[30px] font-bold leading-[1.05] tracking-[-0.035em] text-white sm:text-[38px]">{next.title}</h2>
+                  <p className="mt-3 max-w-[52ch] text-[15.5px] leading-relaxed text-on-plane-2">{next.summary}</p>
+                  <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
+                    <LinkButton href={`/learn/${next.unit}/${next.id}`} variant="signal" size="lg">
+                      {p.lessons[next.id]?.seen?.length ? "Continue lesson" : "Start lesson"}
+                      <ArrowRight size={17} />
+                    </LinkButton>
+                    <span className="tnum text-[14px] text-on-plane-2">
+                      Unit {catalog.units.find((u) => u.id === next.unit)?.n}, lesson {next.n}, {next.minutes} minutes
+                    </span>
+                  </div>
+                </>
+              ) : (
+                <>
+                  <h2 className="font-display text-[30px] font-bold tracking-[-0.035em] text-white sm:text-[38px]">Every lesson is done</h2>
+                  <p className="mt-3 text-[15.5px] text-on-plane-2">Stay sharp with practice tests, mixed review, and speed drills.</p>
+                </>
+              )}
+              <div className="mt-10 max-w-md">
+                <div className="flex items-baseline justify-between text-[13.5px]">
+                  <span className="font-medium text-white">Course progress</span>
+                  <span className="tnum text-on-plane-2">
+                    {doneLessons} of {totalLessons} lessons
                   </span>
                 </div>
-              </>
-            ) : (
-              <>
-                <h2 className="text-[26px] font-bold tracking-[-0.025em] text-ink">Every lesson is done</h2>
-                <p className="mt-2 text-[15px] text-ink-2">Stay sharp with practice tests, mixed review, and speed drills.</p>
-              </>
-            )}
-            <div className="mt-8">
-              <div className="flex items-baseline justify-between text-[13.5px]">
-                <span className="font-medium text-ink-2">Course progress</span>
-                <span className="tnum text-ink-3">
-                  {doneLessons} of {totalLessons} lessons
-                </span>
+                <ProgressBar value={doneLessons / Math.max(1, totalLessons)} tone="signal" className="mt-2.5 bg-white/10" label="Course progress" />
               </div>
-              <ProgressBar value={doneLessons / Math.max(1, totalLessons)} className="mt-2.5" label="Course progress" />
             </div>
-          </Card>
+          </section>
 
           {/* Today */}
           <section>
@@ -173,7 +176,7 @@ export function HomeView() {
             />
             <Card className="px-6 py-6">
               <Roadmap events={p.settings.events} today={today} targetId={target?.id ?? null} />
-              {target ? <p className={cn("mt-6 rounded-[12px] bg-surface-2 px-4 py-3 text-[13.5px] leading-snug", plan.status === "behind" || plan.status === "tight" ? "text-warn" : "text-ink-2")}>{plan.statusNote}</p> : null}
+              {target ? <p className={cn("mt-5 text-[13.5px] leading-snug", plan.status === "behind" || plan.status === "tight" ? "text-warn" : "text-ink-3")}>{plan.statusNote}</p> : null}
             </Card>
           </section>
 

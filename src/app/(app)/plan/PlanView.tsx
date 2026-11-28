@@ -74,7 +74,7 @@ export function PlanView() {
                     <span className="text-[15px] font-semibold text-ink-3">Done</span>
                   ) : (
                     <>
-                      <span className={cn("text-[38px] font-bold leading-none tracking-[-0.03em]", isTarget ? "text-ink" : "text-ink-2")}>{left}</span>
+                      <span className={cn("font-display text-[38px] font-bold leading-none tracking-[-0.03em]", isTarget ? "text-ink" : "text-ink-2")}>{left}</span>
                       <span className="ml-1.5 text-[14px] text-ink-3">{left === 1 ? "day" : "days"}</span>
                     </>
                   )}

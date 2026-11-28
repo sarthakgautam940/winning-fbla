@@ -169,7 +169,7 @@ function CardSession({ title, cards, onClose }: { title: string; cards: Flashcar
         {done ? (
           <div className="animate-fade-up text-center">
             <p className="text-[13.5px] text-ink-3">Deck finished</p>
-            <p className="tnum mt-2 text-[40px] font-semibold text-ink">
+            <p className="font-display tnum mt-2 text-[40px] font-semibold text-ink">
               {tally.got} <span className="text-[20px] font-medium text-ink-3">known,</span> {tally.missed} <span className="text-[20px] font-medium text-ink-3">to review</span>
             </p>
             <Button variant="primary" className="mt-6" onClick={onClose}>
@@ -187,7 +187,7 @@ function CardSession({ title, cards, onClose }: { title: string; cards: Flashcar
               {!flipped ? (
                 <div className="flex min-h-[220px] flex-col items-center justify-center">
                   <p className="text-[12.5px] text-ink-3">{getSkill(card.skill)?.name}</p>
-                  <p className="mt-3 text-[28px] font-semibold leading-tight tracking-[-0.015em] text-ink">{card.term}</p>
+                  <p className="font-display mt-3 text-[28px] font-semibold leading-tight tracking-[-0.015em] text-ink">{card.term}</p>
                   <p className="mt-6 text-[12.5px] text-ink-3">Click or press Space to flip</p>
                 </div>
               ) : (

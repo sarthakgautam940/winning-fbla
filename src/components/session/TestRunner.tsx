@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { Bookmark, Calculator as CalcIcon, ChevronLeft, ChevronRight, Flag, Grid3x3, Pause, Play, X } from "lucide-react";
+import { Bookmark, ChevronLeft, ChevronRight, Flag, Grid3x3, Pause, Play, X } from "lucide-react";
 import type { Letter, QuestionContent } from "@/lib/content-types";
 import { LETTERS } from "@/lib/content-types";
 import { Figure } from "@/components/figures/Figure";
@@ -10,7 +10,7 @@ import { Options } from "@/components/question/Options";
 import { Button, cn, Rich } from "@/components/ui/primitives";
 import { clearActive, completeLesson, getProgress, recordAttempts, saveNow, saveSession, setActive, uid, useProgress, useReady } from "@/lib/progress/store";
 import type { ActiveSession, Mode, SessionKind } from "@/lib/progress/types";
-import { Calculator } from "./Calculator";
+import { DesmosButton } from "@/components/desmos/DesmosDock";
 
 export interface RunnerProps {
   kind: SessionKind;
@@ -50,7 +50,6 @@ export function TestRunner({ kind, refId, title, questions, limitMs, exitHref, r
 
   const [now, setNow] = useState(0);
   const [showMap, setShowMap] = useState(false);
-  const [showCalc, setShowCalc] = useState(false);
   const [confirm, setConfirm] = useState(false);
   const [flagOpen, setFlagOpen] = useState(false);
   const [hideTimer, setHideTimer] = useState(false);
@@ -264,10 +263,7 @@ export function TestRunner({ kind, refId, title, questions, limitMs, exitHref, r
             {paused ? <Play size={15} /> : <Pause size={15} />}
             <span className="hidden sm:inline">{paused ? "Resume" : "Pause"}</span>
           </Button>
-          <Button variant="ghost" size="sm" onClick={() => setShowCalc((v) => !v)} aria-pressed={showCalc}>
-            <CalcIcon size={15} />
-            <span className="hidden sm:inline">Calculator</span>
-          </Button>
+          <DesmosButton />
           <Button variant="ghost" size="sm" onClick={exit} aria-label="Save and exit">
             <X size={16} />
             <span className="hidden sm:inline">Exit</span>
@@ -370,8 +366,6 @@ export function TestRunner({ kind, refId, title, questions, limitMs, exitHref, r
         )}
       </div>
 
-      {showCalc ? <Calculator onClose={() => setShowCalc(false)} /> : null}
-
       {showMap ? (
         <Dialog onClose={() => setShowMap(false)} title="All questions">
           <div className="grid grid-cols-8 gap-1.5 sm:grid-cols-10">
@@ -461,7 +455,7 @@ function FlagBox({ initial, flagged, onSave, onRemove }: { initial: string; flag
 }
 
 function Overlay({ children }: { children?: React.ReactNode }) {
-  return <div className="fixed inset-0 z-40 flex flex-col bg-bg">{children}</div>;
+  return <div className="fixed inset-y-0 left-0 right-0 z-40 flex flex-col bg-bg transition-[right] duration-200 lg:right-[var(--dock-w,0px)]">{children}</div>;
 }
 
 export function Dialog({ title, onClose, children }: { title: string; onClose: () => void; children: React.ReactNode }) {

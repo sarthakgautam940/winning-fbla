@@ -49,7 +49,7 @@ export function LearnOverview() {
             return (
               <li key={u.id}>
                 <Link href={`/learn/${u.id}`} className="group grid grid-cols-[48px_1fr] gap-4 rounded-[12px] px-4 py-4 transition-colors hover:bg-surface-2/60 sm:grid-cols-[48px_1fr_210px] sm:items-center">
-                  <span className={cn("tnum text-[30px] font-bold leading-none tracking-[-0.03em]", complete ? "text-good" : "text-ink-3 group-hover:text-ink")}>
+                  <span className={cn("font-display tnum text-[30px] font-bold leading-none tracking-[-0.03em]", complete ? "text-good" : "text-ink-3 group-hover:text-ink")}>
                     {complete ? <Check size={26} strokeWidth={2.6} /> : u.n}
                   </span>
                   <div className="min-w-0">

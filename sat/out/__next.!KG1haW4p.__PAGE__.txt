@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0711sf133_a1q.js"
+3:"/_next/static/chunks/0772lk3kaprz-.js"
+4:I[83693,["$2","$3"],"GlyphSprite"]
+5:I[24424,["$2","$3"],"JumpDialog"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:"/_next/static/chunks/2n5qeheznvl4u.js"
+9:I[22016,["$2","$3","$8"],""]
+d:"/_next/static/chunks/01kjql8i65lk1.js"
+e:I[4121,["$2","$3","$d"],"Shell"]
+11:"/_next/static/chunks/3stn04nn1_rcg.js"
+12:I[79689,["$2","$3","$d","$11"],"TodayView"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/_next/static/chunks/0fjfv-6ha14xz.css","style"]
+b:X
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/3stn04nn1_rcg.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$b"}}]]
+c:[["children",{"s":"(main)","h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/01kjql8i65lk1.js","async":true}]],["$","$Le",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","div",null,{"style":{"maxWidth":560,"margin":"18vh auto","padding":"0 20px"},"children":[["$","h1",null,{"className":"title","children":"Page not found"}],["$","p",null,{"className":"subtitle","children":"That page isn't part of the bank."}],["$","$L9",null,{"className":"btn","href":"/","style":{"marginTop":24},"children":"Today"}]]}],[]]}]}]]}],"p":"$@f","v":null,"s":"$b"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0fjfv-6ha14xz.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0711sf133_a1q.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0772lk3kaprz-.js","async":true}]],["$","html",null,{"lang":"en","className":"hpvSLW_variable","children":["$","body",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","div",null,{"style":{"maxWidth":560,"margin":"18vh auto","padding":"0 20px"},"children":[["$","h1",null,{"className":"title","children":"Page not found"}],["$","p",null,{"className":"subtitle","children":"That page isn't part of the bank."}],["$","$L9",null,{"className":"btn","href":"/","style":{"marginTop":24},"children":"Today"}]]}],[]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SAT Bank"}],["$","meta","1",{"name":"description","content":"Every hard SAT question type, mastered five times over."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/icon.svg?icon.2z4rfk1co32dv.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$b"}},"a":"$@1d","u":"$@1e","b":"59Vf4s7Onqri33tp1rJol"}
+15:null
+b:300
+1e:true
+b:C
+1d:0
+f:"$undefined"
+a:"$undefined"
+1c:"$undefined"
+16:"$undefined"

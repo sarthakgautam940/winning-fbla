@@ -1,0 +1,34 @@
+{
+  "app": {
+    "[project]/src/app/(main)/bank/page": [
+      "static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2"
+    ],
+    "[project]/src/app/(main)/page": [
+      "static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2"
+    ],
+    "[project]/src/app/(main)/patterns/[key]/page": [
+      "static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2"
+    ],
+    "[project]/src/app/(main)/patterns/page": [
+      "static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2"
+    ],
+    "[project]/src/app/(main)/settings/page": [
+      "static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2"
+    ],
+    "[project]/src/app/(main)/stats/page": [
+      "static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2"
+    ],
+    "[project]/src/app/(main)/view/page": [
+      "static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2"
+    ],
+    "[project]/src/app/_not-found/page": [
+      "static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2"
+    ],
+    "[project]/src/app/practice/page": [
+      "static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}
